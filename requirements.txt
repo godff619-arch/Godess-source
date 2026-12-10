@@ -1,0 +1,8 @@
+discord.py[voice]>=2.7.1
+audioop-lts
+PyNaCl
+yt-dlp[default]
+aiohttp
+python-dotenv
+
+Pillow>=10.0.0

@@ -1,0 +1,34 @@
+services:
+  - type: web
+    name: godess-bot
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: DISCORD_TOKEN
+        sync: false
+      - key: TOKENHARBOR_API_KEY
+        sync: false
+      - key: TOKENHARBOR_BASE_URL
+        value: https://tokenharbor.ai/v1
+      - key: TOKENHARBOR_MODEL
+        value: deepseek-v4.1-flash:free
+      - key: OWNER_USERNAME
+        value: lenoz44
+      - key: PREFIX
+        value: "!"
+      - key: XMIAOM_API_KEY
+        sync: false
+      - key: XMIAOM_BASE_URL
+        value: https://ai.xmiaom.com/v1
+      - key: XMIAOM_MODEL
+        value: deepseek-v4.1-flash
+      - key: CONFIG_CHANNEL_ID
+        sync: false
+      - key: OWNER_ID
+        sync: false
+      - key: AUTO_CHANNEL_IDS
+        sync: false
+      - key: YT_COOKIES
+        sync: false
